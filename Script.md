@@ -2,7 +2,7 @@
 
 ### 脚本语句
 
-1. defval
+1. defval (dv)
 
 定义一个或多个变量，
 变量名称之间用逗号隔开。
@@ -19,13 +19,13 @@
 
 语句格式：mode <func|expr>
 
-3. deffunc
+3. deffunc (df)
 
 定义一个函数。
 
 语句格式：deffunc <函数名> = <函数定义式>
 
-4. displayfunc
+4. displayfunc (dpf)
 
 绘制一个函数的图像，一个函数只能绘制一次。
 
