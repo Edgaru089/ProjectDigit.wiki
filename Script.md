@@ -39,3 +39,5 @@
 5. clear
 
 清除当前脚本中的全部内容，一般用于程序中即时输入。
+
+[关于表达式的更多信息](https://github.com/Edgaru089/ProjectDigit/wiki/Expression)
